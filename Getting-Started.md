@@ -2,7 +2,7 @@ Gravitum is high volume and reliable analytics system for mobile applications. W
 
 ### **Android Platform Specific Configuration**
 
-If you will be releasing your game on Android platform, follow this guide<<insert link>> to set up the required settings in Google Play Developer Console.
+If you will be releasing your game on Android platform, follow [this guide](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/GCM-Setup-Android) to set up the required settings in Google Play Developer Console.
 
 
 ### **SDK Import**
