@@ -3,7 +3,7 @@
 
 Gravitum is high volume and reliable analytics system for mobile applications. We support all major native and mobile platforms by providing dedicated SDKs for each platform. And an online dashboard for analytics monitoring and push campaigns flow setup.
 
-Start Here : [Getting Started Guide](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Getting-Started)
+Start Here : [Getting Started](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Getting-Started)
 
 Android Platform Configuration: [GCM Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/GCM-Setup-Android)
 
