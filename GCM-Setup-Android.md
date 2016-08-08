@@ -19,4 +19,4 @@ The **Sender ID** is also known as the Project Number. You'll need this later in
 
 
 
-Next step  [OneSignal Integration](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration). 
+Next step  [OneSignal Integration](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/OneSignal-Integration). 
