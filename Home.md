@@ -7,7 +7,7 @@ Start Here : [Getting Started Guide](https://github.com/GravitumLabs/gravitum-an
 
 Integrate the OneSignal Push Notifications SDK with Gravitum: Insert Link
 
-Android Platform Configuration: GCM Setup
+Android Platform Configuration: [GCM Setup](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)
 
 Gravitum SDK Initialization : [SDK Initilization](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/SDK-Initialization)
 
