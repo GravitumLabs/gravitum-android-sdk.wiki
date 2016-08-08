@@ -37,6 +37,7 @@ The main aspect is **_Analytics.Init_** method. That's the place where Gravitum 
 * Set user Facebook Id via SetFacebookId method call. The common approach if to get the user Facebook Id from Facebook SDK itself and provide to Gravitum Analytics.
 
 * If you have your own push notifications service implementation, you may use SetDevicePushToken method to provide the unique Id for each user device. If you don't pass any particular token, the Gravitum will generate push token by itself according to the Google Cloud Messaging SenderId you provided with the Init method.
+                 See Sample code to use _**OneSignal user ids**_ here
 
 * Last two SetUserBirthday and SetUserGender speak for themselves. Provide the user birthday via java.util.Date object and user gender via Analytics.Gender enum constant.
 
