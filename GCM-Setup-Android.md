@@ -19,4 +19,4 @@ The **Sender ID** is also known as the Project Number. You'll need this later in
 
 Now it's time to dive into Unity, configure all Gravitum Unity SDK settings and start to programming your game-specific logic.
 
-Next step goes [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started). 
+Next step  [OneSignal SDK Integration](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration). 
