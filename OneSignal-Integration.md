@@ -49,3 +49,8 @@ public class YourAppClass extends Application {
    }
 }
 ```
+
+
+Now it's time to dive into Android, configure all Gravitum Android SDK settings and start to programming your game-specific logic.
+
+Initialize Gravitum Android SDK : [here](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/SDK-Initialization)
