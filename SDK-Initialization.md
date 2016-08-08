@@ -92,4 +92,4 @@ public void onPause() {
 }
 ```
 
-**Important:** You shouldn't send any event according to tracking session length. All the duration tracking events will be sent under the hood. Game session metrics you will find in your Gravitum Developer Dashboard. If you need more detailed information about each API, you can find all the SDK API References here.
+**Important:** You shouldn't send any event for tracking session length. All the duration tracking events will be sent under the hood. Game session metrics will be available in your Gravitum Developer Dashboard. If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/API-Reference)
