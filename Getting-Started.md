@@ -50,5 +50,9 @@ The starting point is to create the brand new Android Studio project. But since 
 
 ![](https://bitbucket-assetroot.s3.amazonaws.com/repository/5aX4j6/1773742940-8.png?Signature=L1BgqhmJ%2Fc%2BkBv8snD9dZKgUJVw%3D&Expires=1470641345&AWSAccessKeyId=AKIAIWY5XSVPZPDQYRQQ&versionId=Nogn_mKAepxCsK6E_6VwP6ZSzURhs_xM)
 
-Next Step:  [GCM Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/GCM-Setup-Android)
+
+Now it's time to dive into Android, configure all Gravitum Android SDK settings and start to programming your game-specific logic.
+
+Initialize Gravitum Android SDK : [here](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/SDK-Initialization)
+
 
