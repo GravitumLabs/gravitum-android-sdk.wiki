@@ -1,10 +1,5 @@
 Gravitum is high volume and reliable analytics system for mobile applications. We support all major native and mobile platforms by providing dedicated SDKs for each platform. And an online dashboard for analytics monitoring and push campaigns flow setup.
 
-### **Android Platform Specific Configuration**
-
-If you will be releasing your game on Android platform, follow [this guide](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/GCM-Setup-Android) to set up the required settings in Google Play Developer Console.
-
-
 ### **SDK Import**
 
 The starting point is to create the brand new Android Studio project. But since you are here, I think, you already have one. So, let's import the SDK's core library into the project. All the following instructions will be illustrated with the screenshots, it will not take much time.
