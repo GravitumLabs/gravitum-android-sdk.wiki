@@ -70,7 +70,7 @@ public class YourAppClass extends Application {
         });
 ```
 
-**Note:** _Analytics.SetDevicePushToken(userId)_: This would Request the  OneSignal userID. Required for Gravitum - OneSignal integration
+**Note:** _Analytics.SetDevicePushToken(userId)_: This would use the  OneSignal userID. Required for Gravitum - OneSignal integration
 
 
 ### 4. Opened Notification Handler 
@@ -99,7 +99,7 @@ public class YourAppClass extends Application {
     }
 ```
 
-**Note:**  If you are currently using OneSignal and have an existing OneSignal notification handler. Please add only this Gravitum code.
+**Note:**  If you are currently using OneSignal and have an existing OneSignal NotificationOpenedHandler. Please add only this Gravitum code to the handler. 
        
 ```ruby 
           String customKey = data.optString("msgid", null);
@@ -126,7 +126,7 @@ Compose a new message via New Message. Select the "Send To Test Users" tab and e
 If you receive this test push notification on your game you are all setup with the Gravitum SDK with push notifications enabled.
 
 ### Integrate Gravitum across your game ###
-If you have followed the steps you should have setup the core [Gravitum Analytics SDK](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started) and integrated [Push Notifications](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration). 
+If you have followed the steps you should have setup the core [Gravitum Analytics SDK](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Getting-Started) and integrated [Push Notifications](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/OneSignal-Integration). 
 
 You are now ready to start using all the available Gravitum methods (user identifiers, custom events, purchase events) to capture and influence player behaviour.
-Please see: [Gravitum - API Reference](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/API-Reference) to setup data capture throughout your game.
+Please see: [Gravitum - API Reference](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/API-Reference) to setup data capture throughout your game.
