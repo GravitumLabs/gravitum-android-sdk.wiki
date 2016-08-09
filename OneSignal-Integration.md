@@ -45,9 +45,71 @@ public class YourAppClass extends Application {
    @Override
    public void onCreate() {
       super.onCreate();
-      OneSignal.startInit(this).init();
+      OneSignal.startInit(this)
+                .setNotificationOpenedHandler(new ExampleNotificationOpenedHandler())
+                .init();
    }
 }
+```
+
+### 3. Obtaining Player ids
+
+**3.1** Add the following to the onCreate method on your Application class after the OneSignal init.
+
+* OneSignal Handler function for when the OneSignal PlayerID is available.
+* See: https://documentation.onesignal.com/docs/android-sdk-api#IdsAvailableHandler
+
+```ruby
+   
+ OneSignal.idsAvailable(new OneSignal.IdsAvailableHandler() {
+            @Override
+            public void idsAvailable(String userId, String registrationId) {
+                if (registrationId != null)
+                  Analytics.SetDevicePushToken(userId);
+            }
+        });
+```
+
+**Note:** _Analytics.SetDevicePushToken(userId)_: This would Request the  OneSignal userID. Required for Gravitum - OneSignal integration
+
+
+### 4. Opened Notification Handler 
+
+**3.1** Add the following when a notification is opened. 
+
+* This handler is called when the player opens the notification received. 
+* See: https://documentation.onesignal.com/docs/android-sdk-api#NotificationOpenedHandler
+
+```ruby
+ private class ExampleNotificationOpenedHandler implements OneSignal.NotificationOpenedHandler {
+        @Override
+        public void notificationOpened(OSNotificationOpenResult openedResult) {
+            OSNotificationAction.ActionType actionType = openedResult.action.actionType;
+            JSONObject data = openedResult.notification.payload.additionalData;
+
+            String customKey = data.optString("msgid", null);
+
+            HashMap<String, Object> pushdata = new HashMap<>();
+            pushdata.put("messageID", customKey);
+            pushdata.put("Status","Opened");
+
+
+            Analytics.SendEvent("pushEvent", pushdata);
+        }
+    }
+```
+
+**Note:**  If you are currently using OneSignal and have an existing OneSignal notification handler. Please add only this Gravitum code.
+       
+```ruby 
+          String customKey = data.optString("msgid", null);
+
+            HashMap<String, Object> pushdata = new HashMap<>();
+            pushdata.put("messageID", customKey);
+            pushdata.put("Status","Opened");
+
+
+            Analytics.SendEvent("pushEvent", pushdata); 
 ```
 
 
