@@ -98,4 +98,4 @@ public void onPause() {
 
 At this point, the SDK is working silently under the hood and custom events and purchases are being sent to the server.
 
-Gravitum uses the OneSignal platform to send push messages. Once you are seeing events arriving on the Gravitum admin dashboard, you can proceed to [GCM Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/GCM-Setup-Android)and [adding OneSignal](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration) for push messaging.
+Gravitum uses the OneSignal platform to send push messages. Once you are seeing events arriving on the Gravitum admin dashboard, you can proceed to [GCM Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/GCM-Setup-Android) and [adding OneSignal](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/OneSignal-Integration) for push messaging.
