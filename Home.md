@@ -5,10 +5,11 @@ Gravitum is high volume and reliable analytics system for mobile applications. W
 
 Start Here : [Getting Started](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Getting-Started)
 
+Gravitum SDK Initialization : [SDK Initilization](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/SDK-Initialization)
+
 Android Platform Configuration: [GCM Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/GCM-Setup-Android)
 
 Integrate the OneSignal Push Notifications SDK with Gravitum: [OneSignal Integration](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/OneSignal-Integration)
 
-Gravitum SDK Initialization : [SDK Initilization](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/SDK-Initialization)
 
 Gravitum Reference: [API Reference](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/API-Reference)
