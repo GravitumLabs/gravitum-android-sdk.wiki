@@ -112,4 +112,21 @@ public class YourAppClass extends Application {
             Analytics.SendEvent("pushEvent", pushdata); 
 ```
 
+### Build & Send a Test Push
+Build & Run your game on an Android device for testing. Once your game is running on a device go to the OneSignal dashboard to send a test push message.
 
+There are many ways to do this on OneSignal. For testing, you can go to to Users>All Users. Find the device you are using and add it as a test user:
+
+![OneSignal Add Test User](https://bitbucket.org/repo/ELjg5a/images/1734331493-Os-add%20test%20users.jpg)
+
+Compose a new message via New Message. Select the "Send To Test Users" tab and ensure that the test user you created is checked.
+
+![](https://bitbucket.org/repo/ELjg5a/images/4074908363-SendPush2TestUsers.jpg)
+
+If you receive this test push notification on your game you are all setup with the Gravitum SDK with push notifications enabled.
+
+### Integrate Gravitum across your game ###
+If you have followed the steps you should have setup the core [Gravitum Analytics SDK](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started) and integrated [Push Notifications](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration). 
+
+You are now ready to start using all the available Gravitum methods (user identifiers, custom events, purchase events) to capture and influence player behaviour.
+Please see: [Gravitum - API Reference](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/API-Reference) to setup data capture throughout your game.
