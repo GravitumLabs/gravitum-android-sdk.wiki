@@ -7,6 +7,7 @@ The starting point is to create the brand new Android Studio project. But since 
 **1.** Right-click on your application module and choose _**Open Module Settings**_
 
 ![1.png](https://bitbucket.org/repo/5aX4j6/images/2533432099-1.png)
+![Drag_&_Drop.png](https://bitbucket.org/repo/eqr5aR/images/2934060367-Drag_&_Drop.png)
 
 
 **2.** Click New Module button (_**+ button**_) in Project Structure window to add Gravitum core module into your Android Studio solution
