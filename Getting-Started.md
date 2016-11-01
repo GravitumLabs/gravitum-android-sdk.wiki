@@ -1,6 +1,6 @@
 ### **SDK Import**
 
-The starting point is to create the brand new Android Studio project. But since you are here, I think, you already have one. So, let's import the SDK's core library into the project. All the following instructions will be illustrated with the screenshots, it will not take much time.
+ Let's start by importing the SDK's core library into the project. All the following instructions will be illustrated with the screenshots, it will not take much time.
 
 **1.** Right-click on your application module and choose _**Open Module Settings**_
 
@@ -8,18 +8,18 @@ The starting point is to create the brand new Android Studio project. But since 
 
 
 
-**2.** Click New Module button (_**+ button**_) in Project Structure window to add Gravitum core module into your Android Studio solution
+**2.** Click New Module button (_**+ button**_) in Project Structure window to add the Gravitum core module into your Android Studio solution.
 
 ![2.png](http://gravitum.com/images/github/Android/2653880243-2.png)
 
 
-**3.** Choose _**Import .JAR or .AAR Package**_ and click the Next button. Gravitum core library is actually the .AAR package, so, this option will be the right choice for you
+**3.** Choose _**Import .JAR or .AAR Package**_ and click the Next button. Gravitum core library is actually the .AAR package. So this option will be the right choice for you.
 
 ![3.png](http://gravitum.com/images/github/Android/87001248-3.png)
 
 
 
-**4.** Find the .AAR package using the ellipsis button ... beside the File name field. Select the right file and press Finish button
+**4.** Find the .AAR package using the ellipsis button ... beside the File name field. Select the right file and press Finish button.
 
 ![4.png](http://gravitum.com/images/github/Android/949205563-4.png)
 
