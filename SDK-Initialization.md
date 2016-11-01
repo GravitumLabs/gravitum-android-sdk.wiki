@@ -4,7 +4,7 @@
 ## **SDK Initialization**
 
 
-Let's move to the actual programming and start with the SDK initialization. To properly initialize Gravitum Android SDK add the following code to the onCreate method on your Activity class.
+Let's move to the actual programming and start with the SDK initialization. To properly initialize Gravitum Android SDK add the following code to the onCreate method in your Activity class.
 
 ```ruby
 @Override
@@ -50,7 +50,7 @@ The simplest way to send events shown below. Use this method if you don't need t
 ```ruby
 Analytics.SendEvent("first_start");
 ```
-To send custom event with data bundle use following code sample. You can provide any event data you want as a HashMap. What data to send with analytics event depends on your game project.
+To send custom events with data bundle use the following code sample. You can provide any event data you want as a HashMap. What data to send with analytics event depends on your game project.
 
 ```ruby
 HashMap<String, Object> data = new HashMap<>();
@@ -61,7 +61,7 @@ data.put("int_data", 10101);
 Analytics.SendEvent("simple_event", data);
 ```
 
-One more specific Analytics event type is Purchase event. The common approach is to track the In-App Purchases with such kind of events. So, send this event every success In-App Purchase. Provide the product Id, price and the currency code of the real In-App Purchase. All these events you will find in one place in Gravitum Dashboard. Purchase event use example is following
+One more specific Analytics event type is the Purchase event. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every success In-App Purchase. Provide the product Id, price and the currency code of the real In-App Purchase. All these events you will find in one place in Gravitum Dashboard. Purchase events use example is following
 
 ```ruby
 Analytics.SendPurchaseEvent("coins_pack", 0.99f, "USD");
