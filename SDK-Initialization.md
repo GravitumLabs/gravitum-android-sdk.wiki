@@ -93,7 +93,7 @@ public void onPause() {
 
 **Important:** You shouldn't send any event for tracking session length. All the duration tracking events will be sent under the hood. Game session metrics will be available in your Gravitum Developer Dashboard. If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/API-Reference)
 
-### Next Step - Push Integration ###
+### Next Step - Push Integration ### (OPTIONAL)
 
 At this point, the SDK is working silently under the hood and custom events and purchases are being sent to the server.
 
