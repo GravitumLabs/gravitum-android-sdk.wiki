@@ -19,4 +19,4 @@ The **Sender ID** is also known as the Project Number. You'll need this later in
 
 Now it's time to dive into Android Studio, configure all Gravitum Android SDK settings and start to programming your game-specific logic.
 
-Next step goes [here]
+Next step goes [here] (https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Getting-Started)
