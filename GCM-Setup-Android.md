@@ -17,6 +17,6 @@ If succeeded, the next popup will appear
 
 The **Sender ID** is also known as the Project Number. You'll need this later in the SDK installation guide.
 
-Now it's time to dive into Android Studio, configure all Gravitum Android SDK settings and start to programming your game-specific logic.
+Now it's time to integrate Gravitum push into your project settings and start receiving push notifications.
 
-Next step goes [here] (https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Getting-Started)
+Next step goes [here] (https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Gravitum-Push-Android)
