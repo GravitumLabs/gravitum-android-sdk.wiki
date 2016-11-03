@@ -2,7 +2,7 @@
 
 Push notifications are an easy way for developers and marketers to send short, real-time, messages to users with announcements, news, or events. They are a feature built into mobile devices, web browsers, and operating systems. If you are here, you are interested in push notifications for Android mobile platform.
 
-IMPORTANT : Please make sure you have your [GCM Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/GCM-Setup-Android)  before you proceed. 
+_**IMPORTANT **_: Please make sure you have your [GCM Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/GCM-Setup-Android)  before you proceed. 
 
 Let's start the push notifications setup with providing all required AndroidManifest.xml tags for Gravitum SDK. You have to add two Gravitum services and one receiver in your main AndroidMaifest.xml file.
 
