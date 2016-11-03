@@ -7,9 +7,10 @@ Start Here : [Getting Started](https://github.com/GravitumLabs/gravitum-android-
 
 Gravitum SDK Initialization : [SDK Initilization](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/SDK-Initialization)
 
+Gravitum Reference: [API Reference](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/API-Reference)
+
 Android Platform Configuration: [GCM Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/GCM-Setup-Android)
 
 Integrate the Gravitum SDK with Push Notifications: [Gravitum Push Integration](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Gravitum-Push-Android)
 
 
-Gravitum Reference: [API Reference](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/API-Reference)
