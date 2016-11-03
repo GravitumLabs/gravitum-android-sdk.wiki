@@ -86,3 +86,25 @@ Let's take a look at all the parameters you will get to your listener onReceived
 **Imaportant:** You will get IReceivedPushMessageListener onReceived callback only when your application is not closed. There are two cases: the app is working foreground and background (but not closed!).
 
 So, when the app is running in the **foreground**, you will get _IReceivedPushMessageListener onReceived_ callback with isAppForeground flag set to _true_ and the notification will not be displayed in system notification bar. In such a case that's your responsibility to display your custom in-game UI for this notification. When the app is running in the **background**, you will get _IReceivedPushMessageListener onReceived_ callback with _isAppForeground_ flag set to false and the notification will be displayed in system notification bar.
+
+
+### Push notifications customization
+
+You have the opportunity to set up custom icons for your push notifications. The notification icons customization page in your Gravitum Dashboard looks like shown in the screenshot below.
+
+![](http://gravitum.com/images/github/Android/2952800426-notification.png)
+
+
+Three customization options are available - _Small icon, Large icon (Android 3.0+) and Big picture icon (Android 4.1+)_. Small and large icons demonstration shown on the next screenshot
+
+![](http://gravitum.com/images/github/Android/3050642879-large_and_small_notification_icon.png)
+
+There are two ways to provide all these icons for your push notification - in the app resources or via Url. If you want to provide your icons as the application resources, you have to add all the files (icon png/jpeg files) in the _res/drawable_ folder of your app project. Let's take a look at the following screenshot. _hello_world_ and _push_icon_ icons will be used for customizing your push notifications.
+
+![](http://gravitum.com/images/github/Android/2385733536-icons.png)
+
+Custom _Small icon_ can be set only via app resources. But _Large icon_ can be set via app resources and via image Url as well.
+If you want to display push notifications with great art presentation, the _big picture_ notification style is right what you are looking for. The example of push notification big picture style is shown in this screenshot
+
+![](http://gravitum.com/images/github/Android/1682142494-BigPictureStyle_PushNotification.png)
+
