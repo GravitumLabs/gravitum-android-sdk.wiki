@@ -112,4 +112,4 @@ _Big picture icon_ can be set both - in application resources and via Url as wel
 
 If any kind of issue will take place while _small/large_ icon loading (e.g. the resource with such a name does not exist or the image was not loaded with the provided Url), the default application icon will be chosen in this case. If any kind of issue will take place while the _big picture icon_ is loading, the notification will not be displayed with the big picture style. Just the general push notification will be displayed in this case.
 
-If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/API-Reference)
+If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/API-Reference) . 
