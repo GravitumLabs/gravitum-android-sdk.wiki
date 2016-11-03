@@ -108,3 +108,7 @@ If you want to display push notifications with great art presentation, the _big 
 
 ![](http://gravitum.com/images/github/Android/1682142494-BigPictureStyle_PushNotification.png)
 
+_Big picture icon_ can be set both - in application resources and via Url as well.
+
+If any kind of issue will take place while _small/large_ icon loading (e.g. the resource with such a name does not exist or the image was not loaded with the provided Url), the default application icon will be chosen in this case. If any kind of issue will take place while the _big picture icon_ is loading, the notification will not be displayed with the big picture style. Just the general push notification will be displayed in this case.
+
