@@ -52,3 +52,37 @@ Analytics.SetReceivedPushListener(new IReceivedPushMessageListener() {
         });
 
 ```
+
+The use-case for launched push listener is following:
+
+```ruby
+
+Analytics.SetLaunchPushListener(new ILaunchedPushMessageListener() {
+            @Override
+            public void onLaunched(int id, String title, String subtitle, String content, JSONObject json) {
+                Log.d("Gravitum", "!!!PUSH LAUNCHED!!! " + Integer.toString(id) + "|" + title + "|" + content + "|" + json.toString());
+            }
+        });
+
+```
+
+**Important**: Make sure, that all these setters have been called before Analytics.Init.
+Let's take a look at all the parameters you will get to your listener onReceived and onLaunched methods. They are the same, despite the _boolean isAppForeground_. This parameter doesn't exist in _ILaunchedPushMessageListener_, just in _IReceivedPushMessageListener_.
+
+**Parameters**
+
+**int** id - notification ID. This is unique identifier for every notification.
+
+**String** title - the title of the notification. You can use this value if you want to make your own in-game notification UI.
+
+**String** subtitle - the subtitle of the notification. You can use this value if you want to make your own in-game notification UI.
+
+**String** content - the content or, in other words, message of the notification. You can use this value if you want to make your own in-game notification UI.
+
+**JSONObject** json - custom additional data that was sent with the notification. Set on the Gravitum Dashboard under Messages > New Message > Additional Fields flag enabled.
+
+**boolean **isAppForeground (for IReceivedPushMessageListener only) - this flag indicates whether the application was in foreground or background mode.
+
+**Imaportant:** You will get IReceivedPushMessageListener onReceived callback only when your application is not closed. There are two cases: the app is working foreground and background (but not closed!).
+
+So, when the app is running in the **foreground**, you will get _IReceivedPushMessageListener onReceived_ callback with isAppForeground flag set to _true_ and the notification will not be displayed in system notification bar. In such a case that's your responsibility to display your custom in-game UI for this notification. When the app is running in the **background**, you will get _IReceivedPushMessageListener onReceived_ callback with _isAppForeground_ flag set to false and the notification will be displayed in system notification bar.
