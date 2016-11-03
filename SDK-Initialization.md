@@ -17,13 +17,32 @@ protected void onCreate(Bundle savedInstanceState) {
     Analytics.SetFacebookId(facebookId);
     Analytics.SetDevicePushToken(device_push_token);
 
+    HashMap<String, Object> fields = new HashMap<>();
+    fields.put("property1", "value1");
+    fields.put("property2", "valu2");
+    Analytics.SetCustomFields(fields);
+
     Calendar birth = Calendar.getInstance();
     birth.set(1989, 5, 24);
     Analytics.SetUserBirthday(new Date(birth.getTimeInMillis()));
     Analytics.SetUserGender(Analytics.Gender.MALE);
 
+    Analytics.SetReceivedPushListener(new IReceivedPushMessageListener() {
+            @Override
+            public void onReceived(int id, String title, String subtitle, String content, boolean isAppForeground, JSONObject json) {
+                // Your custom logic goes here
+            }
+        });
+    Analytics.SetLaunchPushListener(new ILaunchedPushMessageListener() {
+            @Override
+            public void onLaunched(int id, String title, String subtitle, String content, JSONObject json) {
+                // Your custom logic goes here
+            }
+        });
+
     Analytics.Init(this, APP_TOKEN, APP_SECRET, SENDER_ID);
 }
+
 ```
 
 The main aspect is **_Analytics.Init_** method. That's the place where Gravitum Analytics initialization takes place.
