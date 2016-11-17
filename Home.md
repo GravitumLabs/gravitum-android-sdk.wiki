@@ -13,4 +13,8 @@ Gravitum is a high volume and a reliable analytics system for mobile application
 
 5)Integrate the Gravitum SDK with Push Notifications: [Gravitum Push Integration](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Gravitum-Push-Android)
 
+### Guidelines to Events Insertion
+Events Insertion Document : [Level Based Game](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Standard-Events-Format)
+
+
 
