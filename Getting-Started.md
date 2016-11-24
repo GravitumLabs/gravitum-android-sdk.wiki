@@ -45,6 +45,19 @@
 ![8.png](http://gravitum.com/images/github/Android/1773742940-8.png)
 
 
+**Important:** Please, check that you have all the required Google Play Services dependencies in your *build.gradle* file. Open *build.gradle (Module: app)* file and add following dependencies:
+
+```
+#!XML
+
+compile 'com.google.android.gms:play-services-iid:9.6.1'
+compile 'com.google.android.gms:play-services-gcm:9.6.1'
+compile 'com.google.android.gms:play-services-base:9.6.1'
+compile 'com.google.android.gms:play-services-basement:9.6.1'
+```
+
+For this example Google Play Services libs v9.6.1 have been used, but feel free to select the latest version of these libraries for your project build.
+
 
 Now it's time to dive into Android, configure all Gravitum Android SDK settings and start to programming your game-specific logic.
 
