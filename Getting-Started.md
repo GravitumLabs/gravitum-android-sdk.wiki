@@ -47,8 +47,7 @@
 
 **Important:** Please, check that you have all the required Google Play Services dependencies in your *build.gradle* file. Open *build.gradle (Module: app)* file and add following dependencies:
 
-```
-#!XML
+```xml
 
 compile 'com.google.android.gms:play-services-iid:9.6.1'
 compile 'com.google.android.gms:play-services-gcm:9.6.1'
