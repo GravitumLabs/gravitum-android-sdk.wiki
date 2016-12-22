@@ -26,7 +26,7 @@ Let's start the push notifications setup for the [Admin Section](https://admin.g
 
 
 
-Let's start the push notifications setup with providing all required AndroidManifest.xml tags for Gravitum SDK. You have to add two Gravitum services and one receiver in your main AndroidMaifest.xml file.
+Let's move to the push notifications setup in the required AndroidManifest.xml tags for Gravitum SDK. You have to add two Gravitum services and one receiver in your main AndroidMaifest.xml file.
 
 
 **Important**: All the _{YOUR APP BUNDLE ID}_ places should be replaced with your own application bundle ID.
