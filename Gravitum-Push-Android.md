@@ -11,12 +11,15 @@ Let's start the push notifications setup for the [Admin Section](https://admin.g
 ![](http://gravitum.com/images/github/Android/ProjectsDashboard.png)
 
 2. Select List in Project sections
+
 ![](http://gravitum.com/images/github/Android/ProjectsDashboard2.png)
 
 3. Select the Android Icon 
+
 ![](http://gravitum.com/images/github/Android/ProjectsDashboard3.png)
 
 4. Enter your Android Push Token which you received in the previous GCM Section setup. 
+
 ![](http://gravitum.com/images/github/Android/ProjectsDashboard4.png)
 
 
