@@ -17,6 +17,8 @@ If succeeded, the next popup will appear
 
 The **Sender ID** is also known as the Project Number. You'll need this later in the SDK installation guide.
 
+The **Server API Key** is the Android push token that will be required in the admin section setup of the project. 
+
 Now it's time to integrate Gravitum push into your project settings and start receiving push notifications.
 
 Next step goes [here] (https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Gravitum-Push-Android)
